@@ -18,6 +18,26 @@ Currently this adds a couple of things we use that are not yet in the parent rep
     cd parrot
     git checkout working
 
+### 2 Create a config.yml
 
+The config.yml page allows us to configure the vagrant box to our own ends.
+This is an example of the config.yml file I use:
+
+    sites: "/Users/finn/vagrant/sites"
+    databases: "databases" 
+    memory: 2048
+    with_gui: false
+    ip: "192.168.50.4"
+    php_version: "5.6"
+    mysql_version: "5.5"
+    webroot_subdir: "/web"
+    box_name: "Parrot-Trusty"
+    gulp_enabled: true
+    nodejs_enabled: true
+    varnish_enabled: true
+
+For details of each option in config.yml, see https://github.com/computerminds/parrot/wiki/Configuration
+
+   
 
 
