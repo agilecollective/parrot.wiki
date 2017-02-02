@@ -23,7 +23,7 @@ Currently this adds a couple of things we use that are not yet in the parent rep
 The config.yml page allows us to configure the vagrant box to our own ends.
 This is an example of the config.yml file I use:
 
-    sites: "/Users/finn/vagrant/sites"
+    sites: "/Users/finn/sites"
     databases: "databases" 
     memory: 2048
     with_gui: false
@@ -32,11 +32,17 @@ This is an example of the config.yml file I use:
     mysql_version: "5.5"
     webroot_subdir: "/web"
     box_name: "Parrot-Trusty"
-    gulp_enabled: true
-    nodejs_enabled: true
     varnish_enabled: true
+    gulp_enabled: true
 
 For details of each option in config.yml, see https://github.com/computerminds/parrot/wiki/Configuration
+Note: the only one that is not documented yet is the gulp_enabled. This installs nodejs and gulp, ready for sass compilation. 
+
+### 3 Vagrant Up!
+
+    vagrant up
+
+
 
    
 
