@@ -42,6 +42,18 @@ Note: the only one that is not documented yet is the gulp_enabled. This installs
 
     vagrant up
 
+This will take a while, but works for me without errors (OSX 10.10.5, Vagrant 1.8.5, Virtualbox 5.1.6).
+
+### 4 Sites folder
+
+I like to keep my sites and databases folder outside the Vagrant root, to allow me to run different Vagrant boxes with different setups, and avoid duplication of the sites folder. You can do this by specifying an absolute path to the folder rather than a relative path.
+
+### 5 Databases
+When destroying and rebuilding the Vagrant box, it is useful to run the great little script that dumps out all the databases ready for re-importing on a Vagrant up. The script should be run outside of the box from the Vagrant root, and is:
+
+    scripts/dump-databases.sh
+
+See docs here: https://github.com/computerminds/parrot/wiki/Mysql-server
 
 
    
