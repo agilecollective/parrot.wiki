@@ -35,6 +35,10 @@ This is an example of the config.yml file I use:
     varnish_enabled: true
     gulp_enabled: true
 
+Linux: On Linux Luke needed to add this to the config file in order to overcome an error "Error: Could not create user host_user: Execution of '/usr/sbin/useradd -g 1001 -u 1001 host_user' returned 4: useradd: UID 1001 is not unique":
+
+    local_user_uid: 1002
+
 For details of each option in config.yml, see https://github.com/computerminds/parrot/wiki/Configuration
 Note: the only one that is not documented yet is the gulp_enabled. This installs nodejs and gulp, ready for sass compilation. 
 
