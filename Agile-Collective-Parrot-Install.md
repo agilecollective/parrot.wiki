@@ -34,6 +34,7 @@ This is an example of the config.yml file I use:
     box_name: "Parrot-Trusty"
     varnish_enabled: true
     gulp_enabled: true
+    ohmyzsh_enabled: false
 
 Linux: On Linux Luke needed to add this to the config file in order to overcome an error "Error: Could not create user host_user: Execution of '/usr/sbin/useradd -g 1001 -u 1001 host_user' returned 4: useradd: UID 1001 is not unique":
 
